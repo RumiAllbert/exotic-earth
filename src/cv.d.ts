@@ -95,6 +95,7 @@ interface Publications {
 interface Education {
   institution: string;
   url: string;
+  logo?: string;
   area: string;
   studyType: string;
   startDate: DateStr;
