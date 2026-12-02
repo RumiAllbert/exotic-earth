@@ -3,6 +3,7 @@ import { translator, localeFor } from "@/i18n";
 const t = translator(Astro.url.pathname);
 import Section from "../Section.astro";
 import { education, certificates } from "@cv";
+import messages from "@/i18n/messages.json";
 
 const issuerDomains: Record<string, string> = {
   "Politecnico di Milano": "polimi.it",
@@ -57,7 +58,7 @@ function yearOf(date?: string | null): string {
                       {institution}
                     </a>
                   ) : (
-                    institution
+                    institution in messages ? t(institution) : institution
                   )}
                 </h3>
                 <p class="when">

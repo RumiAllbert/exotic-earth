@@ -63,7 +63,7 @@ export const docPages: Record<DocPageId, DocPage> = {
     sections: [
       { heading: "Hi", paragraphs: ["I'm Rumi, a research engineer and classicist in New York. I lead RL environments and post-training at micro1."] },
       { heading: "These days", paragraphs: ["I also run Aeterna Institute and research AI at the Wolfram Institute.", "I teach computing ethics and AI governance at Fei Tian College."] },
-      { heading: "A bit of background", paragraphs: ["I work on LLM personality, Greek and Latin lexicons, and AI interview systems.", "MA Humanities; BS Data Science. I studied Latin and Greek at Vivarium Novum, and Greek in Návplion."] },
+      { heading: "A bit of background", paragraphs: ["I work on LLM personality, Greek and Latin lexicons, and AI interview systems.", "MA Humanities; BS Data Science. I spent a year living in Latin and Greek in Italy, and studied Greek in Návplion."] },
     ],
   },
   contact: {
@@ -174,7 +174,7 @@ function formatEducation(t: (text: string) => string): string {
       const start = yearOf(item.startDate);
       const end = yearOf(item.endDate);
       const lines = [
-        `### ${item.institution}`,
+        `### ${item.institution in messages ? t(item.institution) : item.institution}`,
         "",
         `${t(item.studyType)} · ${t(item.area)} · ${start}–${end}`,
         "",

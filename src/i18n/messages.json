@@ -1546,12 +1546,12 @@
     "la": "Abliterator: indolis LLMs moderatio per activation engineering. PhiloBERTA: lexica Graeca et Latina. Comparatio speech stacks in 300 000 colloquiis per AI habitis. De suspensione: flexio, compositio et cogitatio sub generative models.",
     "grc": "Abliterator· ῥύθμισις ἤθους γλωσσικῶν ὑποδειγμάτων διὰ ἐνεργοποιήσεων. PhiloBERTA· Ἑλληνικὰ καὶ Λατινικὰ λεξικά. Σύγκρισις φωνητικῶν συστημάτων ἐν 300.000 τεχνηταῖς συνεντεύξεσι. Περὶ ἐποχῆς· κλίσις, σύνθεσις καὶ διάνοια ὑπὸ γεννητικῶν ὑποδειγμάτων."
   },
-  "MA Humanities, Ralston College. BS Data Science, Fei Tian College. Latin and Ancient Greek immersion at Vivarium Novum. Greek residency at Harvard's Center for Hellenic Studies, Návplion.": {
-    "es": "Maestría en Humanidades, Ralston College. Licenciatura en Ciencia de Datos, Fei Tian College. Inmersión en latín y griego antiguo en Vivarium Novum. Estancia de griego en el Center for Hellenic Studies de Harvard, Náfplio.",
-    "zh-Hant": "Ralston College 人文學碩士。Fei Tian College 資料科學學士。於 Vivarium Novum 沉浸式學習拉丁語與古希臘語。於哈佛大學希臘研究中心納夫普利翁分部進行希臘語駐地研習。",
-    "it": "Laurea magistrale in discipline umanistiche, Ralston College. Laurea in Data Science, Fei Tian College. Immersione in latino e greco antico a Vivarium Novum. Residenza di greco al Center for Hellenic Studies di Harvard, Nauplia.",
-    "la": "MA Humanities apud Ralston College. BSc Data Science apud Fei Tian College. Vita Latina et Graeca apud Vivarium Novum. Commoratio Graeca in Centro Studiorum Hellenicorum Harvardiano, Naupliae.",
-    "grc": "Δίπλωμα ἀνθρωπιστικῶν σπουδῶν, Ralston College. Πτυχίον ἐπιστήμης δεδομένων, Fei Tian College. Βίος Λατινιστὶ καὶ Ἑλληνιστὶ ἐν Vivarium Novum. Διαμονὴ πρὸς μάθησιν τῆς Ἑλληνικῆς ἐν τῷ Κέντρῳ Ἑλληνικῶν Σπουδῶν τοῦ Harvard, ἐν Ναυπλίῳ."
+  "MA Humanities, Ralston College. BS Data Science, Fei Tian College. A year of full Latin and Ancient Greek immersion in Italy. Greek residency at Harvard's Center for Hellenic Studies, Návplion.": {
+    "es": "Maestría en Humanidades, Ralston College. Licenciatura en Ciencia de Datos, Fei Tian College. Un año de inmersión total en latín y griego antiguo en Italia. Estancia de griego en el Center for Hellenic Studies de Harvard, Náfplio.",
+    "zh-Hant": "Ralston College 人文學碩士。Fei Tian College 資料科學學士。在義大利全程以拉丁語與古希臘語沉浸學習一年。於哈佛大學希臘研究中心納夫普利翁分部進行希臘語駐地研習。",
+    "it": "Laurea magistrale in discipline umanistiche, Ralston College. Laurea in Data Science, Fei Tian College. Un anno di immersione totale in latino e greco antico in Italia. Residenza di greco al Center for Hellenic Studies di Harvard, Nauplia.",
+    "la": "MA Humanities apud Ralston College. BSc Data Science apud Fei Tian College. Vita Latina et Graeca per annum in Italia. Commoratio Graeca in Centro Studiorum Hellenicorum Harvardiano, Naupliae.",
+    "grc": "Δίπλωμα ἀνθρωπιστικῶν σπουδῶν, Ralston College. Πτυχίον ἐπιστήμης δεδομένων, Fei Tian College. Βίος Λατινιστὶ καὶ Ἑλληνιστὶ ἐνιαυτὸν ἐν Ἰταλίᾳ. Διαμονὴ πρὸς μάθησιν τῆς Ἑλληνικῆς ἐν τῷ Κέντρῳ Ἑλληνικῶν Σπουδῶν τοῦ Harvard, ἐν Ναυπλίῳ."
   },
   "Email, phone, and public profiles.": {
     "es": "Correo, teléfono y perfiles públicos.",
@@ -1791,12 +1791,19 @@
     "la": "De LLM personality, lexicis Graecis Latinisque et AI interview systems laboro.",
     "grc": "Περὶ LLM personality, λεξικῶν Ἑλληνικῶν τε καὶ Λατινικῶν, καὶ AI interview systems ἐργάζομαι."
   },
-  "MA Humanities; BS Data Science. I studied Latin and Greek at Vivarium Novum, and Greek in Návplion.": {
-    "es": "Maestría en Humanidades; licenciatura en Ciencia de Datos. Estudié latín y griego en Vivarium Novum, y griego en Náfplio.",
-    "zh-Hant": "人文學碩士；資料科學學士。我在 Vivarium Novum 研習拉丁語與希臘語，並在納夫普利翁研習希臘語。",
-    "it": "Laurea magistrale in discipline umanistiche; laurea in Data Science. Ho studiato latino e greco al Vivarium Novum e greco a Nauplia.",
-    "la": "MA Humanities; BS Data Science. Latine Graeceque apud Vivarium Novum studui et Graece Naupliae.",
-    "grc": "MA Humanities· BS Data Science. Λατινικὰ καὶ Ἑλληνικὰ ἐν Vivarium Novum ἐμελέτησα, καὶ Ἑλληνικὰ ἐν Ναυπλίῳ."
+  "MA Humanities; BS Data Science. I spent a year living in Latin and Greek in Italy, and studied Greek in Návplion.": {
+    "es": "Maestría en Humanidades; licenciatura en Ciencia de Datos. Pasé un año viviendo en latín y griego en Italia, y estudié griego en Náfplio.",
+    "zh-Hant": "人文學碩士；資料科學學士。我曾在義大利以拉丁語與希臘語生活一年，並在納夫普利翁研習希臘語。",
+    "it": "Laurea magistrale in discipline umanistiche; laurea in Data Science. Ho vissuto un anno in latino e greco in Italia e ho studiato greco a Nauplia.",
+    "la": "MA Humanities; BS Data Science. Annum in Italia Latine Graeceque vixi, et Graece Naupliae studui.",
+    "grc": "MA Humanities· BS Data Science. Ἐνιαυτὸν ἐν Ἰταλίᾳ Λατινιστὶ καὶ Ἑλληνιστὶ ἔζησα, καὶ Ἑλληνικὰ ἐν Ναυπλίῳ ἐμελέτησα."
+  },
+  "Latin and Greek immersion, Italy": {
+    "es": "Inmersión en latín y griego, Italia",
+    "zh-Hant": "拉丁語與希臘語沉浸式學習，義大利",
+    "it": "Immersione in latino e greco, Italia",
+    "la": "Vita Latina et Graeca, in Italia",
+    "grc": "Βίος Λατινιστὶ καὶ Ἑλληνιστί, ἐν Ἰταλίᾳ"
   },
   "Email, phone, and links.": {
     "es": "Correo, teléfono y enlaces.",
