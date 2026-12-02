@@ -3,6 +3,7 @@ import { translator, localeFor } from "@/i18n";
 const t = translator(Astro.url.pathname);
 import Section from "../Section.astro";
 import { education, certificates } from "@cv";
+import messages from "@/i18n/messages.json";
 
 const issuerDomains: Record<string, string> = {
   "Politecnico di Milano": "polimi.it",
@@ -35,14 +36,15 @@ function yearOf(date?: string | null): string {
           endDate,
           area,
           url,
+          logo,
           studyType,
           highlights,
         }) => (
           <li class="school">
-            {url && (
+            {(logo || url) && (
               <img
                 class="logo"
-                src={`https://www.google.com/s2/favicons?domain=${new URL(url).hostname}&sz=64`}
+                src={logo ?? `https://www.google.com/s2/favicons?domain=${new URL(url).hostname}&sz=64`}
                 alt=""
                 width="24"
                 height="24"
@@ -57,7 +59,7 @@ function yearOf(date?: string | null): string {
                       {institution}
                     </a>
                   ) : (
-                    institution
+                    institution in messages ? t(institution) : institution
                   )}
                 </h3>
                 <p class="when">
